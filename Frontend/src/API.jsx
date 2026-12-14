@@ -1,4 +1,4 @@
-import axios, {options} from "axios";
+import axios from "axios";
 
 // const BASE_URL = "http://101.201.65.66:3000/api";
 // const BASE_URL = "/api";
